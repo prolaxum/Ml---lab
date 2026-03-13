@@ -1,0 +1,1 @@
+print("Run scripts individually from src folder")
